@@ -56,10 +56,12 @@ I build production systems that handle real users, real payments, and real scale
 ### [Bhairav Aaradhya](https://github.com/harsh01369/bhairav-aaradhya-showcase) (Startup)
 Spiritual tech platform with 35 pages, 12 database models, and dual payment gateways (Stripe + Instamojo). Includes a content automation engine that generates 3,500+ social media pieces across Instagram, Pinterest, and Twitter. 700K+ monthly organic reach.
 React 19, Express 5, PostgreSQL, Prisma, Firebase Auth, Puppeteer.
+[Live Demo](https://www.bhairavaaradhyaa.com)
 
 ### [UWEAR UK](https://github.com/harsh01369/uwear-platform-showcase) (Production E-commerce)
 Full e-commerce ecosystem with customer storefront, backend API, and admin dashboard. Stripe payments, SendGrid emails, JWT + RBAC auth, sales analytics with Chart.js, Excel export.
 React 18, Express, MongoDB, Stripe, SendGrid, Chart.js.
+[Live Demo](https://uwearuk.com/)
 
 ### [HELEC](https://github.com/harsh01369/helec) (AI Chat Agent)
 Real-time AI customer support chat for e-commerce. Groq LLM (llama-3.3-70b) powers responses at 10x the speed of OpenAI. WebSocket communication with conversation memory and session persistence.
@@ -91,3 +93,4 @@ React 19, Tailwind CSS, Framer Motion, EmailJS.
 [![Email](https://img.shields.io/badge/Email-work.harshkhetia@gmail.com-D14836?logo=gmail&logoColor=white)](mailto:work.harshkhetia@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-harsh--khetia111-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/harsh-khetia111)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Live_Site-000000?logo=vercel&logoColor=white)](https://portfoliowebsite-psi-sepia.vercel.app)
+
