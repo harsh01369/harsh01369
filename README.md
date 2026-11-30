@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.harshkhetia.dev"><img src="assets/hero.svg" width="100%" alt="Harsh Khetia, full-stack and AI engineer in Manchester. I build AI features that check their own output. Open to roles and projects."></a>
+  <a href="https://www.harshkhetia.dev"><img src="assets/hero.svg" width="100%" alt="Harsh Khetia, full-stack and AI engineer in Manchester. I build AI features that check their own output. Open to roles and projects. An example AI answer is checked line by line."></a>
 </p>
 
 <p align="center">
