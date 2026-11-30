@@ -1,33 +1,33 @@
-# Harsh Khetia
+<p align="center">
+  <a href="https://www.harshkhetia.dev"><img src="assets/hero.svg" width="100%" alt="Harsh Khetia, full-stack and AI engineer in Manchester. I build AI features that check their own output. Open to roles and projects."></a>
+</p>
 
-Full-stack and AI engineer in Manchester, UK. Open to remote roles and client projects.
+<p align="center">
+  <a href="https://www.harshkhetia.dev"><img src="assets/btn-portfolio.svg" width="30%" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/harsh-khetia111"><img src="assets/btn-linkedin.svg" width="30%" alt="LinkedIn"></a>
+  <a href="mailto:hello@harshkhetia.dev"><img src="assets/btn-email.svg" width="30%" alt="Email hello@harshkhetia.dev"></a>
+</p>
 
-I build AI features that check their own output.
+<p align="center">
+  <img src="assets/ticker.svg" width="100%" alt="TypeScript, React, Next.js, Node.js, PostgreSQL, Playwright, Claude, Python, Stripe, Docker">
+</p>
 
-[Portfolio](https://www.harshkhetia.dev) · [LinkedIn](https://www.linkedin.com/in/harsh-khetia111) · [hello@harshkhetia.dev](mailto:hello@harshkhetia.dev)
+<p align="center">
+  <a href="https://github.com/harsh01369/silentgreen"><img src="assets/silentgreen.svg" width="49%" alt="SilentGreen checks AI answers against the source."></a>
+  <a href="https://github.com/harsh01369/auditable"><img src="assets/auditable.svg" width="49%" alt="Auditable: accessibility audits where every AI finding is checked on the page."></a>
+  <a href="https://github.com/harsh01369/jobengine"><img src="assets/jobengine.svg" width="49%" alt="JobEngine: a self-hosted job search that scores every listing."></a>
+  <a href="https://github.com/harsh01369/bhairav-aaradhya-showcase"><img src="assets/bhairav.svg" width="49%" alt="Bhairav Aaradhyaa: a live platform with 946 pages, two payment gateways and 18x search growth in six months."></a>
+  <a href="https://github.com/harsh01369/contentforge-showcase"><img src="assets/contentforge.svg" width="49%" alt="ContentForge: one source of content published to four social platforms."></a>
+  <a href="https://github.com/harsh01369/uwear-platform-showcase"><img src="assets/uwear.svg" width="49%" alt="UWEAR UK: store, API and admin dashboard, September 2024 to February 2026."></a>
+</p>
 
-## AI that shows its evidence
+<p align="center">
+  <b>More code:</b>
+  <a href="https://github.com/harsh01369/helec">HELEC</a> ·
+  <a href="https://github.com/harsh01369/cybership-carrier-service">CyberShip</a> ·
+  <a href="https://github.com/harsh01369/returnwindow">ReturnWindow</a>
+</p>
 
-**[SilentGreen](https://github.com/harsh01369/silentgreen)** checks work done by AI and automations without asking a model to grade a model. [Live](https://silentgreen.vercel.app)
-
-**[Auditable](https://github.com/harsh01369/auditable)** audits accessibility and verifies each model finding against the real page before reporting it.
-
-## Products
-
-**[JobEngine](https://github.com/harsh01369/jobengine)** is a self-hosted job search tool. It gathers listings, scores them against your profile and drafts a tailored CV and cover letter.
-
-**[Bhairav Aaradhyaa](https://github.com/harsh01369/bhairav-aaradhya-showcase)** is a live platform I build and run: 946 pages, two payment gateways and 18x organic search growth in six months. [Live](https://www.bhairavaaradhyaa.com)
-
-**[ContentForge](https://github.com/harsh01369/contentforge-showcase)** turns structured content into images and captions and publishes them to four social platforms.
-
-**[UWEAR UK](https://github.com/harsh01369/uwear-platform-showcase)** is a three application e-commerce platform I worked on as a Junior Web Developer, September 2024 to February 2026.
-
-## More code
-
-- [HELEC](https://github.com/harsh01369/helec): real-time AI support chat with SvelteKit, Fastify, Socket.IO and PostgreSQL
-- [CyberShip](https://github.com/harsh01369/cybership-carrier-service): carrier independent shipping rates in TypeScript
-- [ReturnWindow](https://github.com/harsh01369/returnwindow): finds the return dates that change an Indian tax residency result
-
-## Tools
-
-TypeScript, JavaScript, Python · React, Next.js, SvelteKit, Tailwind CSS · Node.js, Express, Fastify · PostgreSQL, MongoDB, Prisma · Playwright, Puppeteer, Stripe, Docker, Vercel
+<p align="center">
+  <a href="mailto:hello@harshkhetia.dev"><img src="assets/footer.svg" width="100%" alt="Got something to build? Email hello@harshkhetia.dev"></a>
+</p>
